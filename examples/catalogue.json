@@ -1,0 +1,76 @@
+{
+  "currency": "USD",
+  "packages": [
+    {
+      "name": "Starter Automation",
+      "base_price": 1800,
+      "includes": [
+        "Lead intake + CRM sync",
+        "Follow-up cadence (email)",
+        "Basic reporting dashboard"
+      ]
+    },
+    {
+      "name": "Growth Automation",
+      "base_price": 4500,
+      "includes": [
+        "Everything in Starter",
+        "AI inbox triage + draft replies",
+        "Proposal + invoice automation",
+        "WhatsApp follow-up"
+      ]
+    },
+    {
+      "name": "Scale Revenue Ops",
+      "base_price": 9500,
+      "includes": [
+        "Everything in Growth",
+        "Multi-pipeline forecast + stale-deal alerts",
+        "Payment chasing + escalation ladder",
+        "Approval queues + audit log"
+      ]
+    }
+  ],
+  "add_ons": [
+    {
+      "keyword": "whatsapp",
+      "description": "WhatsApp follow-up channel",
+      "price": 600
+    },
+    {
+      "keyword": "invoice",
+      "description": "Invoice + payment-chasing automation",
+      "price": 750
+    },
+    {
+      "keyword": "payment",
+      "description": "Invoice + payment-chasing automation",
+      "price": 750
+    },
+    {
+      "keyword": "inbox",
+      "description": "AI inbox triage with human-approved drafts",
+      "price": 900
+    },
+    {
+      "keyword": "booking",
+      "description": "Booking/appointment automation",
+      "price": 650
+    },
+    {
+      "keyword": "appointment",
+      "description": "Booking/appointment automation",
+      "price": 650
+    },
+    {
+      "keyword": "report",
+      "description": "Weekly revenue reporting pack",
+      "price": 500
+    },
+    {
+      "keyword": "onboarding",
+      "description": "Client onboarding workflow",
+      "price": 700
+    }
+  ]
+}
